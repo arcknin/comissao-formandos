@@ -1,0 +1,264 @@
+@import "tailwindcss";
+
+
+.conteudo{
+ font-size: 50;
+  
+}
+
+  body {
+    background-color: #f0f0f0;
+    font-family: 'Arial', sans-serif;
+   
+  
+  }
+  .h1{
+    font-size: 35px;
+     background-color: #ffffff;
+  padding: 20px 40px;
+  border-radius: 15px;
+  border: 2px solid darkgray;
+  width: fit-content;
+  margin: 50px auto 0 auto; 
+  
+  
+  };;;
+/*cor das paginas*/
+ 
+  .inicio{
+    font-size: 35px;
+    
+    border-radius: 15px;
+    border: 2px solid darkgrey;
+    width: fit-content;
+  margin: 15px auto 0 auto; 
+
+  };
+  
+  .container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  text-align: center;
+  
+}
+
+
+
+
+.titulo-box {
+  font-family: 'arial', sans-serif;
+  background: white;
+  padding: 20px 40px;
+  border-radius: 15px;
+  border: 2px solid #dcdcdc;
+  width: fit-content;
+  margin: 0 auto 50px auto; 
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.08);
+}
+
+.titulo-box h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 150px);
+  gap: 550px;
+  row-gap: 100px;
+  font-family: 'arial', sans-serif
+  
+}
+
+.grid h3 {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.grid p {
+  font-size: 22px;
+  color: #555;
+};
+
+.card {
+  position: relative;
+  width: 540px;
+  height: 200px;
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+};;
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.top-bar {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 40px;
+  height: 6px;
+  border-top-right-radius: 8px;
+};;;
+
+   Cores exemplo 
+.pink .top-bar { background: #ff4d6d; }
+.blue .top-bar { background: #3a86ff; }
+.yellow .top-bar { background: #ffbe0b; }
+.green .top-bar { background: #38b000; }
+.purple .top-bar { background: #8338ec; }
+.red .top-bar { background: #ef233c; }
+.orange .top-bar { background: #fb5607; }
+.cyan .top-bar { background: #00b4d8; }
+.lime .top-bar { background: #80ed99; }
+.gray .top-bar { background: #6c757d; }
+
+.grid-membros {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 40px;
+  justify-items: center;
+  margin-top: 40px;
+}
+
+.membro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.foto {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%; /* deixa redonda */
+  object-fit: cover;
+}
+
+/* CAIXA DO TEXTO */
+.membro h3,
+.membro p {
+  background-color: #ffffff;
+  width: 180px;
+  padding: 8px;
+  margin: 0;
+}
+
+.membro h3 {
+  margin-top: 15px;
+  font-size: 18px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.membro p {
+  color: #666;
+  font-size: 14px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  padding-bottom: 15px;
+}
+
+/* SOMBRA NA CAIXA */
+.membro h3,
+.membro p {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+;
+
+.not {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+};
+
+.not h1 {
+ font-size: 50px;
+ color: rgb(0, 0, 0);
+ box-shadow: 0 0 10px black;
+ border-radius: 10px;
+}
+
+
+.link {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #0070f3;
+  text-decoration: none;
+  border: 2px solid #0070f3;
+  padding: 10px 20px;
+  border-radius: 5px;
+  transition: background-color 0.3s, color 0.3s;
+};
+
+/*Css para a pagina de propostas*/
+
+.propostas {
+  padding: 80px 10%;
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  min-height: 100vh;
+}
+
+.titulo {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat( 2, minmax(320px, 1fr));
+  gap: 40px;
+}
+
+.card {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.card h2 {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  color: #111827;
+}
+
+.card p {
+  font-size: 1.1rem;
+  color: #4b5563;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+}
+
+.vermelho::before { background: #ef4444; }
+.azul::before { background: #3b82f6; }
+.amarelo::before { background: #f59e0b; }
+.verde::before { background: #22c55e; }
+
+
